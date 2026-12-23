@@ -1,1 +1,31 @@
-Welcome to the rocko-talking-studio wiki!
+# Rocko Talking Studio Wiki
+
+**Rocko Talking Studio** is a community **Rocko App** (`agent-rocko-app`) wrapping [`TMElyralab/MuseTalk`](https://github.com/TMElyralab/MuseTalk) (MIT) for audio-driven lip-sync talking-head video generation paired with Agent Rocko's native TTS engines and Video Media Editor (VME).
+
+---
+
+## Install in Agent Rocko
+1. Open **Apps** in Agent Rocko (or **Rocko App Manager**).
+2. Search GitHub for `rocko-talking-studio` or paste `https://github.com/aivrar/rocko-talking-studio`.
+3. Review permissions (`data.read`, `data.write`, `gpu.use`) and click **Install**.
+
+---
+
+## Setting Up the Optional MuseTalk GPU Runtime
+Nothing auto-downloads during use. To enable GPU lip-sync rendering (~8 GB+ VRAM):
+1. Install `TMElyralab/MuseTalk` and its isolated Python venv under `<app_dir>/data/runtime/`.
+2. Place local MuseTalk model weights under `<app_dir>/data/models/` (offline-only).
+3. Click **MuseTalk Setup** in the app header to check `runtime_status` and exact missing paths.
+
+---
+
+## Workflow (Native TTS → Talking Studio → VME)
+1. Generate speech audio with Agent Rocko's native **Chatterbox**, **F5-TTS**, or **Fish Speech** (or use Voice Conversion) and stage the avatar video/image + audio into `data/inbox/`.
+2. Create a session in **Rocko Talking Studio** with `avatar_ref` (`sha256:...`), `audio_ref` (`sha256:...`), script notes, `bbox_shift` (`-50..50`), and `fps` (`1..60`).
+3. Click **Run Preflight** to verify SHA-256 hashes and runtime readiness.
+4. Launch `lipsync_render` as a GPU-leased background job — finished MP4 clips are saved with SHA-256 digests under `data/outputs/` ready to ingest into VME (and optionally upscaled with native **SeedVR2**).
+
+---
+
+## Tool Reference
+`session_list`, `session_get`, `session_save`, `preflight`, `lipsync_render`, `render_list`, `runtime_status`.
