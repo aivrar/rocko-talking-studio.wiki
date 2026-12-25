@@ -1,3 +1,5 @@
+[![Rocko Talking Studio](https://raw.githubusercontent.com/aivrar/rocko-talking-studio/main/docs/assets/hero.png)](https://agentrocko.com/)
+
 # Rocko Talking Studio Wiki
 
 **Rocko Talking Studio** is a community **Rocko App** (`agent-rocko-app`) wrapping [`TMElyralab/MuseTalk`](https://github.com/TMElyralab/MuseTalk) (MIT) for audio-driven lip-sync talking-head video generation paired with Agent Rocko's native TTS engines and Video Media Editor (VME).
@@ -29,3 +31,10 @@ Nothing auto-downloads during use. To enable GPU lip-sync rendering (~8 GB+ VRAM
 
 ## Tool Reference
 `session_list`, `session_get`, `session_save`, `preflight`, `lipsync_render`, `render_list`, `runtime_status`.
+
+---
+
+## Agent Rocko Ecosystem
+
+- **Core Workspace:** [Agent Rocko](https://github.com/aivrar/AgentRocko) · [agentrocko.com](https://agentrocko.com/) · [User Manual](https://agentrocko.com/manual/) · [Windows `.exe` Releases](https://github.com/aivrar/AgentRocko/releases/latest)
+- **All 7 Official Rocko Apps:** [Rocko App Manager](https://github.com/aivrar/rocko-app-manager) · [Rocko DAW](https://github.com/aivrar/rocko-daw) · [Rocko 3D Studio](https://github.com/aivrar/rocko-3d-studio) · [Rocko LoRA Studio](https://github.com/aivrar/rocko-lora-studio) · [Rocko Talking Studio](https://github.com/aivrar/rocko-talking-studio) · [Rocko Torrent](https://github.com/aivrar/rocko-torrent) · [Rocko Train Studio](https://github.com/aivrar/rocko-train-studio)
